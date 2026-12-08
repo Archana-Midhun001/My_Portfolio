@@ -1,0 +1,27 @@
+{
+    "name": "ARCHANA AJITH",
+
+    "profilePictureUrl": "images/pictures/archana.jpg",
+    "resumePdfUrl": "",
+
+    "statusCircleVisible": true,
+    "statusCircleVariant": "available",
+    "statusCircleHoverMessage": "status_message_available_for_freelance",
+
+    "locales": {
+        "en": {
+            "localized_name": "ARCHANA AJITH",
+            "localized_name_stylized": " [[ARCHANA AJITH]]",
+            "status_message_available_for_freelance": "Available for freelance!",
+            "roles": [
+                "Backend Developer",
+                "Frontend Developer",
+                "Software Engineer",
+                "FullStack Developer",
+                "Digital Marketer"
+            ],
+            "name_pronunciation_ipa": "/ARCHANA AJITH/",
+            "name_pronunciation_audio_url": "audio/english-name-pronunciation.mp3"
+        }
+    }
+}
